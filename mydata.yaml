@@ -1,0 +1,12 @@
+train: /home/featurize/work/2025/9/yolo-cbam-train/datasets/images/train
+val: /home/featurize/work/2025/9/yolo-cbam-train/datasets/images/val
+test: /home/featurize/work/2025/9/yolo-cbam-train/datasets/images/test
+
+nc: 6
+names:
+  0: person
+  1: obsticle_oc
+  2: animal
+  3: vehicle
+  4: motor_bicycle
+  5: train

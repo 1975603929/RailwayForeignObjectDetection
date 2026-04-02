@@ -1,0 +1,14 @@
+第一步：安装python3.9和配置环境
+?方法一【推荐】：
+先安装ananconda软件，推荐清华源地址：https://mirrors.tuna.tsinghua.edu.cn/anaconda/archive/
+?安装完成后，在conda命令窗口（conda Prompt)，
+?使用命令"conda create -n py39 python=3.9"创建3.9的虚拟环境
+?激活虚拟环境“conda activate py39”
+?配置镜像源“pip config set global.index-url https://pypi.tuna.tsinghua.edu.cn/simple”
+?安装环境：“pip install -r c:/detection/requirements.txt” requiremnts.txt为程序中的第三方环境包和版本，具体地址按实际存放位置为准
+第二步：运行程序
+按照以上两步环境配置完成后，直接运行MainProgram.py文件即可打开程序。
+命令为：python main.py
+【推荐】
+下载pycharm社区版，使用pycharm打开文件引入anconda的py39环境，运行main.py文件，
+如果需要登录页面则 运行main_withlogin.py文件。

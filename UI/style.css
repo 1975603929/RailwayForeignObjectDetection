@@ -1,0 +1,133 @@
+/* 主色调重新定义 */
+:root {
+    --primary-500: #6366F1;   /* 主蓝 */
+    --primary-300: #A5B4FC;   /* 辅助蓝 */
+    --secondary-500: #8B5CF6; /* 紫 */
+    --success-500: #22C55E;   /* 绿 */
+    --warning-500: #F59E0B;   /* 黄 */
+    --danger-500: #EF4444;    /* 红 */
+}
+
+/* 主窗口背景 (加入玻璃拟态效果) */
+QMainWindow {
+    background:
+        linear-gradient(135deg,
+            rgba(248, 250, 255, 0.9) 0%,
+            rgba(235, 238, 245, 0.9) 100%),
+        url(:/icons/ui_imgs/bg_texture.png); /* 添加微纹理背景 */
+    backdrop-filter: blur(10px);
+}
+
+/* 重新设计分组框 (卡片式UI) */
+QGroupBox {
+    background: rgba(255, 255, 255, 0.85);
+    border: 1px solid rgba(203, 213, 225, 0.3);
+    border-radius: 12px;
+    padding: 20px;
+    margin-top: 20px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+QGroupBox::title {
+    background: linear-gradient(90deg,
+        var(--primary-500) 0%,
+        var(--secondary-500) 100%);
+    color: white;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font: 500 15px 'Segoe UI';
+    left: 16px;
+    top: -12px;
+}
+
+/* 现代按钮设计 */
+QPushButton {
+    background: linear-gradient(135deg,
+        var(--primary-500) 0%,
+        var(--secondary-500) 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 14px 28px;
+    font: 500 14px 'Segoe UI';
+    letter-spacing: 0.5px;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+QPushButton:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 10px 15px -3px rgba(99, 102, 241, 0.15);
+}
+
+QPushButton:pressed {
+    transform: translateY(1px);
+}
+
+/* 操作按钮差异化设计 */
+QPushButton#PicBtn { border-left: 4px solid var(--success-500); }
+QPushButton#VideoBtn { border-left: 4px solid var(--warning-500); }
+QPushButton#CapBtn { border-left: 4px solid var(--danger-500); }
+
+/* 输入控件现代风格 */
+QLineEdit, QDoubleSpinBox {
+    background: rgba(255, 255, 255, 0.95);
+    border: 2px solid #E2E8F0;
+    border-radius: 8px;
+    padding: 10px 16px;
+    font: 14px 'Segoe UI';
+    color: #1E293B;
+}
+
+QLineEdit:focus, QDoubleSpinBox:focus {
+    border-color: var(--primary-300);
+    box-shadow: 0 0 0 3px rgba(165, 180, 252, 0.3);
+}
+
+/* 表格增强设计 */
+QTableWidget {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 8px;
+    gridline-color: rgba(226, 232, 240, 0.5);
+}
+
+QHeaderView::section {
+    background: linear-gradient(180deg,
+        var(--primary-500) 0%,
+        var(--secondary-500) 100%);
+    color: white;
+    font: 500 14px 'Segoe UI';
+    padding: 16px;
+}
+
+QTableWidget::item {
+    padding: 12px;
+    color: #475569;
+    border-bottom: 1px solid #F1F5F9;
+}
+
+/* 数据展示标签设计 */
+QLabel[objectName^="label_"] {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 6px;
+    padding: 8px 12px;
+    border-left: 4px solid var(--primary-500);
+    font: 500 14px 'Consolas';
+    color: #475569;
+}
+
+/* 工人插画容器优化 */
+#frame_2 {
+    border: 2px solid rgba(255, 255, 255, 0.8);
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.85);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+}
+
+/* 底部信息栏设计 */
+#frame_5 {
+    background: linear-gradient(90deg,
+        rgba(255, 255, 255, 0.9) 0%,
+        rgba(248, 250, 255, 0.9) 100%);
+    border-radius: 0 0 16px 16px;
+    border-top: 1px solid rgba(226, 232, 240, 0.5);
+}
